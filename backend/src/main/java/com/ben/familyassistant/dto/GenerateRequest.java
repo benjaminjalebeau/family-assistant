@@ -1,8 +1,8 @@
 package com.ben.familyassistant.dto;
 
+import lombok.Data;
+
+@Data
 public class GenerateRequest {
     private int count;
-
-    public int getCount() { return count; }
-    public void setCount(int count) { this.count = count; }
 }

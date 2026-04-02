@@ -24,12 +24,11 @@ public class GroqService {
     private String apiKey;
 
     private final RestTemplate restTemplate;
-    private final ObjectMapper objectMapper;
+    private final ObjectMapper objectMapper = new ObjectMapper();
     private final FamilyService familyService;
 
-    public GroqService(RestTemplate restTemplate, ObjectMapper objectMapper, FamilyService familyService) {
+    public GroqService(RestTemplate restTemplate, FamilyService familyService) {
         this.restTemplate = restTemplate;
-        this.objectMapper = objectMapper;
         this.familyService = familyService;
     }
 
